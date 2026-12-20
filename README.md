@@ -220,3 +220,6 @@ the Redis-based deduplication in the off-chain service. D
 
 <!-- handsoff-issue-546 -->
 - #546: COST_MODEL.md numbers no longer match resource_baseline.toml
+
+<!-- handsoff-issue-580 -->
+- #580: initialize accepts a zero admin address without complaint
