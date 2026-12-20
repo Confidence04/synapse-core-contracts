@@ -17,6 +17,11 @@
 
 set -euo pipefail
 
+if [[ $# -ne 2 ]]; then
+  echo "Usage: diff_profiles.sh <profile-a> <profile-b>" >&2
+  exit 2
+fi
+
 mode="compare"
 case "${1:-}" in
   "") ;;
